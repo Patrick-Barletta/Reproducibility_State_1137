@@ -1,0 +1,16 @@
+{
+  "case": "case_ACTIVSg10k",
+  "pf_dc": 0.95,
+  "n_states": 1528,
+  "n_target_states": 57,
+  "n_cols": 1031,
+  "ctrl_ok_states": 45,
+  "ctrl_fail_states": 12,
+  "cells_pass": 46116,
+  "cells_fail_site": 279,
+  "cells_fail_ctrl": 12372,
+  "cells_fail_total": 12651,
+  "retry_submitted": 283,
+  "retry_recovered": 4,
+  "wall_seconds": 186.144
+}

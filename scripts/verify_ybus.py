@@ -95,6 +95,14 @@ def build_ybus(mpc: dict):
     return Ybus, br_params
 
 
+def _require_finite(arr, name: str) -> np.ndarray:
+    a = np.asarray(arr, dtype=np.float64)
+    if not np.all(np.isfinite(a)):
+        bad = int(np.size(a) - np.count_nonzero(np.isfinite(a)))
+        raise ValueError(f"Non-finite values ({bad}) detected in solution field '{name}'")
+    return a
+
+
 def verify_solution(mpc: dict, sol: dict, n_real_gen: int = 2485) -> dict:
     """Verify full nonlinear AC KCL, bounds, MVA limits, and quadratic fuel cost."""
     bus = mpc["bus"]
@@ -103,16 +111,20 @@ def verify_solution(mpc: dict, sol: dict, n_real_gen: int = 2485) -> dict:
     base_mva = mpc["baseMVA"]
     nb = bus.shape[0]
 
-    vm = np.array(sol["vm_pu"], dtype=np.float64)
-    va = np.deg2rad(np.array(sol["va_deg"], dtype=np.float64))
+    vm = _require_finite(sol["vm_pu"], "vm_pu")
+    va = np.deg2rad(_require_finite(sol["va_deg"], "va_deg"))
+    if vm.shape != (nb,) or va.shape != (nb,):
+        raise ValueError(f"Expected voltage arrays of shape ({nb},), got {vm.shape} / {va.shape}")
     V = vm * np.exp(1j * va)
 
     Ybus, br_params = build_ybus(mpc)
     S_calc_mva = V * np.conj(Ybus @ V) * base_mva
 
     # Real generation injection & bounds
-    pg = np.array(sol["pg_mw"], dtype=np.float64)[:n_real_gen]
-    qg = np.array(sol["qg_mvar"], dtype=np.float64)[:n_real_gen]
+    pg = _require_finite(sol["pg_mw"], "pg_mw")[:n_real_gen]
+    qg = _require_finite(sol["qg_mvar"], "qg_mvar")[:n_real_gen]
+    if pg.shape != (n_real_gen,) or qg.shape != (n_real_gen,):
+        raise ValueError(f"Expected generator arrays of length >= {n_real_gen}, got {pg.shape} / {qg.shape}")
     P_gen = np.zeros(nb, dtype=np.float64)
     Q_gen = np.zeros(nb, dtype=np.float64)
     max_pg_viol = 0.0
@@ -120,24 +132,26 @@ def verify_solution(mpc: dict, sol: dict, n_real_gen: int = 2485) -> dict:
     fuel_cost = 0.0
     for k in range(n_real_gen):
         if gen[k, 7] <= 0.0:
-            max_pg_viol = max(max_pg_viol, abs(pg[k]))
-            max_qg_viol = max(max_qg_viol, abs(qg[k]))
+            max_pg_viol = max(max_pg_viol, abs(float(pg[k])))
+            max_qg_viol = max(max_qg_viol, abs(float(qg[k])))
             continue
         b = int(round(gen[k, 0])) - 1
         P_gen[b] += pg[k]
         Q_gen[b] += qg[k]
         pmax, pmin = float(gen[k, 8]), float(gen[k, 9])
         qmax, qmin = float(gen[k, 3]), float(gen[k, 4])
-        max_pg_viol = max(max_pg_viol, pmin - pg[k], pg[k] - pmax)
-        max_qg_viol = max(max_qg_viol, qmin - qg[k], qg[k] - qmax)
+        max_pg_viol = max(max_pg_viol, pmin - float(pg[k]), float(pg[k]) - pmax)
+        max_qg_viol = max(max_qg_viol, qmin - float(qg[k]), float(qg[k]) - qmax)
         c2, c1, c0 = float(gencost[k, 4]), float(gencost[k, 5]), float(gencost[k, 6])
-        fuel_cost += c2 * pg[k] * pg[k] + c1 * pg[k] + c0
+        fuel_cost += c2 * float(pg[k]) * float(pg[k]) + c1 * float(pg[k]) + c0
 
     # Net load after constant-PF native + unity-PF campus shedding
     pd_tot = bus[:, 2].copy()
     qd_tot = bus[:, 3].copy()
-    sn = np.array(sol["shed_nat_mw"], dtype=np.float64)
-    sc = np.array(sol["shed_dc_mw"], dtype=np.float64)
+    sn = _require_finite(sol["shed_nat_mw"], "shed_nat_mw")
+    sc = _require_finite(sol["shed_dc_mw"], "shed_dc_mw")
+    if sn.shape != (nb,) or sc.shape != (nb,):
+        raise ValueError(f"Expected shedding arrays of shape ({nb},), got {sn.shape} / {sc.shape}")
 
     # Recover native Pd (subtract 500 MW campus from campus bus if present)
     pd_nat = pd_tot.copy()
@@ -179,10 +193,12 @@ def verify_solution(mpc: dict, sol: dict, n_real_gen: int = 2485) -> dict:
             pct = 100.0 * max(abs(Sf), abs(St)) / rate_a if rate_a > 0.0 else 0.0
             key_flows[k] = (Sf.real, Sf.imag, St.real, St.imag, rate_a, pct)
 
-    cost_diff = abs(fuel_cost - float(sol["reported_fuel_cost_usd_h"]))
+    rep_cost = float(sol["reported_fuel_cost_usd_h"])
+    if not math.isfinite(rep_cost):
+        raise ValueError("Non-finite reported_fuel_cost_usd_h")
+    cost_diff = abs(fuel_cost - rep_cost)
     cost_rel = cost_diff / max(1.0, abs(fuel_cost))
-    return {
-        "name": sol["case_name"],
+    metrics = {
         "nat_mw": float(np.sum(sn)),
         "dc_mw": float(np.sum(sc)),
         "fuel_cost": fuel_cost,
@@ -195,17 +211,24 @@ def verify_solution(mpc: dict, sol: dict, n_real_gen: int = 2485) -> dict:
         "max_shed_viol_mw": max_shed_viol,
         "cost_diff_usd_h": cost_diff,
         "cost_rel": cost_rel,
+    }
+    for k, val in metrics.items():
+        if not math.isfinite(val):
+            raise ValueError(f"Non-finite computed metric '{k}': {val}")
+    return {
+        "name": sol["case_name"],
+        **metrics,
         "key_flows": key_flows,
     }
 
 
 def main():
+    sol_paths = sorted((ROOT / "data/solutions").glob("*.sol.json.gz"))
     print("=" * 92)
-    print("1. INDEPENDENT COMPLEX-YBUS VERIFICATION OF ALL 9 HEADLINE STATE-1137 SOLUTIONS")
+    print(f"1. INDEPENDENT COMPLEX-YBUS VERIFICATION OF ALL {len(sol_paths)} TABLE-IX STATE-1137 SOLUTIONS")
     print("=" * 92)
     mpc_cache = {}
     results = {}
-    sol_paths = sorted((ROOT / "data/solutions").glob("*.sol.json.gz"))
     for spath in sol_paths:
         with gzip.open(spath, "rt", encoding="utf-8") as gz:
             sol = json.load(gz)

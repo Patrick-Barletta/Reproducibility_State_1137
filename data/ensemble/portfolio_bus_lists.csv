@@ -1,0 +1,9 @@
+portfolio,col_idx,internal_idx_0based,matpower_bus_i,activsg10k_bus_id,area,base_kv,campus_mw
+high_degree,1,1010,1011,11011,1,765.0,500.0
+high_degree,1,4731,4732,26126,6,345.0,500.0
+high_degree,1,6328,6329,30399,8,765.0,500.0
+high_degree,1,7765,7766,50356,10,500.0,500.0
+low_degree,2,197,198,10198,1,345.0,500.0
+low_degree,2,1243,1244,13161,2,345.0,500.0
+low_degree,2,3604,3605,23515,5,765.0,500.0
+low_degree,2,6467,6468,40076,9,500.0,500.0

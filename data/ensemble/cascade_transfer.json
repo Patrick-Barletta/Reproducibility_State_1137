@@ -1,0 +1,281 @@
+{
+  "scope": "conditional v5 clusters, no regional immigration or loading hazard",
+  "input_sha256": {
+    "tail_validation5_dev_full.json": "eb699cfd6110240812e30fb0b21954406f9b74715f115dc273de27b28de32a42",
+    "umm_system_fit.json": "698eb3432191cfc520231951716478d8d3a47f0609435026578ec09b030ba0ad",
+    "kernel_calibration.json": "e978ed87d68a4c0aef366b28e49b7e394008772482cad4db0b2e49ef13af602f",
+    "bpa_lines.csv": "f6f02413e0d439b08603a0ceb45b2cfd5d5a0aed2b2a989794ecb2153fa67338"
+  },
+  "master": 20260826,
+  "replicas_per_line": 4,
+  "horizon_min": 40320,
+  "taus_min": [
+    1.7488244293691573,
+    118.91629122332016,
+    2618.742193976581
+  ],
+  "bpa_log_duration_mu_sd": [
+    3.7017506921227357,
+    2.2936661075212745
+  ],
+  "dc_sample_per_grid": 128,
+  "demand_scale": 1.0,
+  "cases": {
+    "case_ACTIVSg2000": {
+      "case_sha256": "1738688e46309801723c020b9e33dabd5e0ca569d9751e13809106d48a79acf8",
+      "branch_count": 3206,
+      "eligible_lines": 2345,
+      "directed_band_pairs": {
+        "1": 12370,
+        "2": 19812,
+        "3-4": 95094
+      },
+      "fits": {
+        "BPA": {
+          "source_rho": 0.37492757648234704,
+          "full": {
+            "rho": 0.24937355388962756,
+            "clusters": 9380,
+            "expected_delayed_clusters": 1672.322851305327,
+            "sd_delayed_clusters": 37.03530469399566,
+            "delayed_clusters": 1669,
+            "different_line_seed_clusters": 361,
+            "delayed_arrivals": 2262,
+            "initiating_partners": 1584,
+            "total_marks": 13572,
+            "delayed_z": -0.08972118179618394,
+            "dc": {
+              "roots": 128,
+              "snapshots": 324,
+              "suppressed_marks": 10,
+              "delayed_physical_trips": 19,
+              "delayed_other_seed_trips": 6,
+              "split_episodes": 1,
+              "delayed_split_episodes": 0,
+              "island_snapshots": 2,
+              "unknown_unserved_snapshots": 0
+            }
+          },
+          "no_cross": {
+            "rho": 0.16361780390131225,
+            "clusters": 9380,
+            "expected_delayed_clusters": 1415.7564212870334,
+            "sd_delayed_clusters": 34.67090019891438,
+            "delayed_clusters": 1438,
+            "different_line_seed_clusters": 0,
+            "delayed_arrivals": 1854,
+            "initiating_partners": 1584,
+            "total_marks": 13150,
+            "delayed_z": 0.6415633452073766,
+            "dc": {
+              "roots": 128,
+              "snapshots": 313,
+              "suppressed_marks": 6,
+              "delayed_physical_trips": 17,
+              "delayed_other_seed_trips": 0,
+              "split_episodes": 1,
+              "delayed_split_episodes": 0,
+              "island_snapshots": 1,
+              "unknown_unserved_snapshots": 0
+            }
+          }
+        },
+        "UMM": {
+          "source_rho": 0.15310022798331385,
+          "full": {
+            "rho": 0.2913487492599771,
+            "clusters": 9380,
+            "expected_delayed_clusters": 1489.2644707267013,
+            "sd_delayed_clusters": 35.25927080542604,
+            "delayed_clusters": 1516,
+            "different_line_seed_clusters": 685,
+            "delayed_arrivals": 2061,
+            "initiating_partners": 1814,
+            "total_marks": 13672,
+            "delayed_z": 0.7582553088189313,
+            "dc": {
+              "roots": 128,
+              "snapshots": 343,
+              "suppressed_marks": 1,
+              "delayed_physical_trips": 32,
+              "delayed_other_seed_trips": 9,
+              "split_episodes": 0,
+              "delayed_split_episodes": 0,
+              "island_snapshots": 0,
+              "unknown_unserved_snapshots": 0
+            }
+          },
+          "no_cross": {
+            "rho": 0.10659975463145752,
+            "clusters": 9380,
+            "expected_delayed_clusters": 948.4550236217951,
+            "sd_delayed_clusters": 29.19849937314958,
+            "delayed_clusters": 950,
+            "different_line_seed_clusters": 0,
+            "delayed_arrivals": 1120,
+            "initiating_partners": 1814,
+            "total_marks": 12554,
+            "delayed_z": 0.05291286920127127,
+            "dc": {
+              "roots": 128,
+              "snapshots": 310,
+              "suppressed_marks": 3,
+              "delayed_physical_trips": 16,
+              "delayed_other_seed_trips": 0,
+              "split_episodes": 1,
+              "delayed_split_episodes": 1,
+              "island_snapshots": 1,
+              "unknown_unserved_snapshots": 0
+            }
+          }
+        }
+      },
+      "dc": {
+        "unique_masks": 208,
+        "converged": 205,
+        "errors": {
+          "island generation capacity shortfall": 3
+        },
+        "max_kcl_mw": 4.260982677806169e-10,
+        "hybrid_exact": true,
+        "gpu_columns": 205,
+        "island_manifests": 3,
+        "service_checks": {
+          "isolated_load_removed_for_service_check": 3
+        }
+      },
+      "archive": "case_ACTIVSg2000.cascades.json.gz",
+      "archive_sha256": "bf0002a2e07f2ed12c081a354a1e5d955c287c6f9bd9b739898af3a44503efc6"
+    },
+    "case_ACTIVSg10k": {
+      "case_sha256": "e6c568995e63091266bbfa3d25707bd81c55b7475d1d922fed7579893032a123",
+      "branch_count": 12706,
+      "eligible_lines": 9726,
+      "directed_band_pairs": {
+        "1": 40582,
+        "2": 67472,
+        "3-4": 225560
+      },
+      "fits": {
+        "BPA": {
+          "source_rho": 0.37492757648234704,
+          "full": {
+            "rho": 0.240519665360339,
+            "clusters": 38904,
+            "expected_delayed_clusters": 6685.59410045761,
+            "sd_delayed_clusters": 74.37669642112911,
+            "delayed_clusters": 6711,
+            "different_line_seed_clusters": 1172,
+            "delayed_arrivals": 9061,
+            "initiating_partners": 6576,
+            "total_marks": 56010,
+            "delayed_z": 0.34158413541977173,
+            "dc": {
+              "roots": 128,
+              "snapshots": 349,
+              "suppressed_marks": 13,
+              "delayed_physical_trips": 30,
+              "delayed_other_seed_trips": 8,
+              "split_episodes": 37,
+              "delayed_split_episodes": 6,
+              "island_snapshots": 45,
+              "unknown_unserved_snapshots": 0
+            }
+          },
+          "no_cross": {
+            "rho": 0.16361780390131225,
+            "clusters": 38904,
+            "expected_delayed_clusters": 5871.917677372148,
+            "sd_delayed_clusters": 70.609124558148,
+            "delayed_clusters": 6082,
+            "different_line_seed_clusters": 0,
+            "delayed_arrivals": 7843,
+            "initiating_partners": 6576,
+            "total_marks": 54626,
+            "delayed_z": 2.9752857572231304,
+            "dc": {
+              "roots": 128,
+              "snapshots": 331,
+              "suppressed_marks": 15,
+              "delayed_physical_trips": 25,
+              "delayed_other_seed_trips": 0,
+              "split_episodes": 38,
+              "delayed_split_episodes": 7,
+              "island_snapshots": 53,
+              "unknown_unserved_snapshots": 0
+            }
+          }
+        },
+        "UMM": {
+          "source_rho": 0.15310022798331385,
+          "full": {
+            "rho": 0.28403547753515695,
+            "clusters": 38904,
+            "expected_delayed_clusters": 5746.0714483534775,
+            "sd_delayed_clusters": 69.80966078209582,
+            "delayed_clusters": 5677,
+            "different_line_seed_clusters": 2214,
+            "delayed_arrivals": 7416,
+            "initiating_partners": 7572,
+            "total_marks": 55326,
+            "delayed_z": -0.9894253543084454,
+            "dc": {
+              "roots": 128,
+              "snapshots": 323,
+              "suppressed_marks": 1,
+              "delayed_physical_trips": 21,
+              "delayed_other_seed_trips": 6,
+              "split_episodes": 35,
+              "delayed_split_episodes": 4,
+              "island_snapshots": 42,
+              "unknown_unserved_snapshots": 0
+            }
+          },
+          "no_cross": {
+            "rho": 0.10659975463145752,
+            "clusters": 38904,
+            "expected_delayed_clusters": 3933.7627120450234,
+            "sd_delayed_clusters": 59.46429043726636,
+            "delayed_clusters": 4089,
+            "different_line_seed_clusters": 0,
+            "delayed_arrivals": 4833,
+            "initiating_partners": 7572,
+            "total_marks": 52236,
+            "delayed_z": 2.6105968273303266,
+            "dc": {
+              "roots": 128,
+              "snapshots": 310,
+              "suppressed_marks": 2,
+              "delayed_physical_trips": 15,
+              "delayed_other_seed_trips": 0,
+              "split_episodes": 36,
+              "delayed_split_episodes": 5,
+              "island_snapshots": 45,
+              "unknown_unserved_snapshots": 0
+            }
+          }
+        }
+      },
+      "dc": {
+        "unique_masks": 222,
+        "converged": 162,
+        "errors": {
+          "island generation capacity shortfall": 55,
+          "dcopf: demand 0.000000 MW outside generation capability [21.260000, 21.260000] \u2014 infeasible": 1,
+          "dcopf: demand 0.000000 MW outside generation capability [16.770000, 68.700000] \u2014 infeasible": 4
+        },
+        "max_kcl_mw": 1.4677254966954933e-09,
+        "hybrid_exact": true,
+        "gpu_columns": 159,
+        "island_manifests": 65,
+        "service_checks": {
+          "isolated_load_removed_for_service_check": 55,
+          "full_demand_opf": 3,
+          "empty_island_units_off_for_service_check": 7
+        }
+      },
+      "archive": "case_ACTIVSg10k.cascades.json.gz",
+      "archive_sha256": "72c549f7fdd327ed132e2e8832a0bf073323e14a9599b48d38fa6964f9c46dfc"
+    }
+  }
+}

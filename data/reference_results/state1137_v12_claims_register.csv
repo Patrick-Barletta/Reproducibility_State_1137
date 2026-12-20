@@ -1,0 +1,271 @@
+id,loc,item,context,value,unit,class,source
+A01,Intro,states in screening sweep,funnel,4600000,states,E,funnel
+A02,Intro,states promoted to FP64 AC solving,funnel,1528,states,C,funnel
+A03,Intro,strict-DC interrupted sites on state 1137,of 957 total,955,sites,C,dc_cpu
+A04,Intro,strict-DC interrupted sites in ensemble,denominator,957,sites,C,dc_cpu
+A05,Intro,state 1137 is the sole failing state with nc cells under every policy,funnel claim,true,flag,C,funnel
+A06,Intro,single-site placements above 230 kV,manifest,1028,sites,E,struct
+A07,Intro,placement columns in total,manifest,1031,columns,E,struct
+M01,II-A,delay scale 1,M-DCF-v5,1.749,min,S,outage_model
+M02,II-A,delay scale 2,M-DCF-v5,118.916,min,S,outage_model
+M03,II-A,delay scale 3,M-DCF-v5,2618.742,min,S,outage_model
+M04,II-A,eligible lines,of 12706 branches,9726,branches,S,struct
+M05,II-A,spectral radius BPA,ACTIVSg10k,0.241,none,S,outage_model
+M06,II-A,spectral radius UMM,ACTIVSg10k,0.284,none,S,outage_model
+B01,II-B,outage mask,state 1137,"9065;9150;9261",branch idx,E,struct
+B02,II-B,rated 500 kV capacity removed,br 9150 + br 9065,5085.89,MVA,E,struct
+B03,Table I,br 9150 rating,,2553.69,MVA,E,struct
+B04,Table I,br 9065 rating,,2532.20,MVA,E,struct
+B05,II-B,pure-inelastic cost,col 830 bus 40852,2500812.26,USD/h,T,aw_inelastic
+B06,II-B,pure-inelastic max_prim_kcl,col 830,6.70e-9,p.u.,V,aw_inelastic
+B07,II-B,pure-inelastic cost,col 829 bus 40851,2511226.63,USD/h,T,aw_inelastic
+B08,II-B,pure-inelastic max_prim_kcl,col 829,1.53e-11,p.u.,V,aw_inelastic
+B09,II-B,minimum elastic shedding among the other 1029 columns,equal priority,8.78,MW,V,aw_elastic
+B10,II-B,AC-feasible columns,state 1138 mask 9065;9261,1031,columns,C,aw_inelastic
+B11,II-B,control shedding,T3 mask 9150;9261,0.00,MW,I,ipopt
+B12,II-B,br 9259 loading,T3,98.10,% MVA,I,ipopt
+B13,II-B,AC-feasible columns,state 1148 mask 9261,1031,columns,C,aw_inelastic
+B14,II-B,autotransformer rating each,br 9251-9253,1607,MVA,E,struct
+B15,II-B,local generation at 40851,,530,MW,E,struct
+B16,II-B,flow via br 9260 into 40852,control,10.94,MW,T,audit
+B17,II-B,flow per 765/500 autotransformer,control,304.44,MW,T,audit
+B18,II-B,br 9259 rating,,970.81,MVA,E,struct
+B19,II-B,br 9260 rating,,291.05,MVA,E,struct
+C01,II-C,V_nat,parameter,50000,USD/MWh,E,struct
+C02,II-C,maximum generator marginal cost,ACTIVSg10k,34.77,USD/MWh,E,struct
+C03,II-C,barrier slack summed over load buses,mu 1e-8,4e-4,MW,V,aw_elastic
+C04,II-C,active load buses,,4173,buses,E,struct
+C05,II-C,zero-shedding threshold,,0.01,MW,E,struct
+T2-01,Table II,control native shedding,DC-OPF,62.84,MW,E,dc_cpu
+T2-02,Table II,control native shedding,AC-OPF,93.28,MW,V,aw_elastic
+T2-03,Table II,AC minus DC,control,30.44,MW,D,derived
+T2-04,Table II,AC over DC,control,48.4,%,D,derived
+T2-05,Table II,shed at bus 40529,DC,53.90,MW,E,dc_cpu
+T2-06,Table II,shed at bus 40558,DC,8.94,MW,E,dc_cpu
+T2-07,Table II,shed at bus 40529,AC,65.98,MW,V,aw_elastic
+T2-08,Table II,shed at bus 40528,AC,22.86,MW,V,aw_elastic
+T2-09,Table II,shed at bus 40558,AC,4.44,MW,V,aw_elastic
+T2-10,Table II,production cost,DC control,2491487.29,USD/h,E,dc_cpu
+T2-11,Table II,production cost,AC control,2532392.62,USD/h,V,aw_elastic
+T2-12,Table II,cost difference,AC minus DC,40905,USD/h,D,derived
+T2-13,Table II,Area-9 minimum voltage,AC control,0.9518,p.u.,V,audit
+T2-14,Table II,Area-9 maximum voltage,AC control,1.1000,p.u.,V,audit
+T2-15,Table II,Area-9 buses at Vmax,AC control,14,buses,C,audit
+T2-16,III,Area-13 bus 70134 at Vmin,AC control,0.9000,p.u.,V,audit
+T3-01,Table III,br 9259 S/P/Q/derating,AC control,970.81|924.26|297.02|46.55,MVA|MW|Mvar|MW,V,audit
+T3-02,Table III,br 9262 S/P/Q/derating,AC control,260.26|256.58|43.59|3.68,MVA|MW|Mvar|MW,V,audit
+T3-03,Table III,br 8887 S/P/Q/derating,AC control,202.13|200.72|23.82|1.41,MVA|MW|Mvar|MW,V,audit
+T3-04,Table III,br 9289 S/P/Q/derating,AC control,205.24|202.89|30.97|2.35,MVA|MW|Mvar|MW,V,audit
+T3-05,Table III,br 9290 S/P/Q/derating,AC control,205.24|202.89|30.97|2.35,MVA|MW|Mvar|MW,V,audit
+T3-06,Table III,br 9291 S/P/Q/derating,AC control,205.24|202.89|30.97|2.35,MVA|MW|Mvar|MW,V,audit
+T3-07,Table III,br 9860 S/P/Q/derating,AC control,132.03|131.10|15.60|0.93,MVA|MW|Mvar|MW,V,audit
+T4-01,Table IV,floors on; AC MVA limits,control,93.28,MW,I,ipopt
+T4-02,Table IV,floors on; AC active-only limits,T2,59.43,MW,I,ipopt
+T4-03,Table IV,floors on; DC,control,62.84,MW,E,dc_cpu
+T4-04,Table IV,floors lifted; AC MVA limits,T1a,26.81,MW,I,ipopt
+T4-05,Table IV,floors lifted; AC active-only limits,T5,0.00,MW,I,ipopt
+T4-06,Table IV,T5 raw value,Ipopt bound relaxation,-0.0042,MW,I,ipopt
+T4-07,Table IV,floors lifted; DC,native,0.000000,MW,E,dc_cpu
+T4-08,Table IV,DC cost with floors lifted,native,2453961.44,USD/h,E,dc_cpu
+T4-09,Table IV,DC max_kcl with floors lifted,native,2.23e-9,MW,E,dc_cpu
+T4-10,III,total Pmin of the 11 units,,336.85,MW,E,struct
+T4-11,III,Shapley share Pmin floors,,62.95,MW,D,derived
+T4-12,III,Shapley share Pmin floors,,67.5,%,D,derived
+T4-13,III,Shapley share reactive derating,,30.33,MW,D,derived
+T4-14,III,Shapley share reactive derating,,32.5,%,D,derived
+T4-15,III,floors effect measured first,,66.47,MW,D,derived
+T4-16,III,derating effect measured first,,33.85,MW,D,derived
+T4-17,III,overlap of the two effects,,7.03,MW,D,derived
+T4-18,III,derating as share of AC-DC gap,,111.2,%,D,derived
+T4-19,III,other AC effects net,,-3.41,MW,D,derived
+T4-20,III,br 9259 P and Q in T2,,953.6|388,MW|Mvar,I,ipopt
+T4-21,III,br 9259 loading in T2,MVA / MW,106.07|98.23,%,I,ipopt
+T4-22,III,extra active power on br 9259 in T2,,29.4,MW,I,ipopt
+L01,IV,lambda_P at 40852,control,-15563.0,USD/MWh,V,aw_dual
+L02,IV,lambda_Q at 40852,control,-7774.8,USD/Mvarh,V,aw_dual
+L03,IV,lambda_P at 40860,control,29010.2,USD/MWh,V,aw_dual
+L04,IV,lambda_Q at 40860,control,6679.1,USD/Mvarh,V,aw_dual
+L05,IV,active LMP jump across br 9261,V_nat 50000,44573.2,USD/MWh,D,aw_dual
+L06,IV,active LMP jump across br 9261,V_nat 5000,4485.91,USD/MWh,V,aw_dual
+L07,IV,Area-9 active LMP span,V_nat 50000,80389.2,USD/MWh,D,aw_dual
+L08,IV,Area-9 active LMP span,V_nat 5000,7975.83,USD/MWh,V,aw_dual
+L09,VI,lambda_P at 40966,control,64826,USD/MWh,V,aw_dual
+L10,IV,siting flip in native shedding,40852 vs 40860,438.43,MW,D,derived
+L11,IV,siting flip in production cost,40852 vs 40860,57785,USD/h,D,derived
+T5-01,Table V,control,DC eq nat|AC eq nat|AC r2 nat|AC r1000 nat,62.84|93.28|93.28|93.29,MW,V,aw_elastic
+T5-02,Table V,control cost and tier,AC eq,2532393|acceptable,USD/h|tier,V,aw_elastic
+T5-03,Table V,40852 col 830,DC eq|AC eq|AC r2|AC r1000 nat,0.00|0.00|0.00|0.00,MW,T,aw_elastic
+T5-04,Table V,40852 col 830 cost tier iters,AC eq,2500822|strict|58,USD/h|tier|it,T,aw_elastic
+T5-05,Table V,40851 col 829,DC eq|AC eq|AC r2|AC r1000 nat,0.00|0.00|0.00|0.00,MW,T,aw_elastic
+T5-06,Table V,40851 col 829 cost tier iters,AC eq,2511237|strict|69,USD/h|tier|it,T,aw_elastic
+T5-07,Table V,40765 col 812,DC eq|AC eq|AC r2|AC r1000 nat,0.00|8.78|8.78|8.78,MW,V,aw_elastic
+T5-08,Table V,40765 col 812 cost tier,AC eq,2530796|acceptable,USD/h|tier,V,aw_elastic
+T5-09,Table V,40766 col 813,DC eq|AC eq|AC r2|AC r1000 nat,4.84|34.86|34.86|34.86,MW,V,aw_elastic
+T5-10,Table V,40766 col 813 cost tier,AC eq,2523714|acceptable,USD/h|tier,V,aw_elastic
+T5-11,Table V,40860 col 831 nat,DC eq|AC eq|AC r2|AC r1000,351.08|438.43|93.30|93.29,MW,T,aw_elastic
+T5-12,Table V,40860 col 831 campus shed,DC eq|AC eq|AC r2|AC r1000,0.0|0.0|500.0|500.0,MW,T,aw_elastic
+T5-13,Table V,40860 col 831 cost tier iters,AC eq,2558607|strict|93,USD/h|tier|it,T,aw_elastic
+T5-14,Table V,40515 col 787 nat,DC eq|AC eq|AC r2|AC r1000,339.68|447.60|93.29|93.30,MW,T,aw_elastic
+T5-15,Table V,40515 col 787 campus shed,DC eq|AC eq|AC r2|AC r1000,0.0|0.0|500.0|500.0,MW,T,aw_elastic
+T5-16,Table V,40515 col 787 cost tier iters,AC eq,2555407|strict|91,USD/h|tier|it,T,aw_elastic
+T5-17,Table V,40805 col 819 nat,DC eq|AC eq|AC r2|AC r1000,301.11|362.86|138.40|93.35,MW,V,aw_elastic
+T5-18,Table V,40805 col 819 campus shed,DC eq|AC eq|AC r2|AC r1000,0.0|0.0|404.9|500.0,MW,V,aw_elastic
+T5-19,Table V,40805 col 819 cost tier,AC eq,2557237|acceptable,USD/h|tier,V,aw_elastic
+T5-20,Table V,high_degree col 1 nat,DC eq|AC eq|AC r2|AC r1000,64.57|93.80|93.80|93.80,MW,V,aw_elastic
+T5-21,Table V,high_degree col 1 cost tier,AC eq,2574395|acceptable,USD/h|tier,V,aw_elastic
+T5-22,Table V,low_degree col 2 nat,DC eq|AC eq|AC r2|AC r1000,66.79|95.86|95.86|93.73,MW,V,aw_elastic
+T5-23,Table V,low_degree col 2 campus shed,AC r1000,500.0,MW,V,aw_elastic
+T5-24,Table V,low_degree col 2 cost tier,AC eq,2565076|nc,USD/h|tier,V,aw_elastic
+T5-25,Table V,low_degree col 2 residuals,AC eq prim|dual|comp|iters,5.74e-6|3.43e-6|2.63e-10|219,p.u.|it,V,aw_elastic
+T5-26,Table V,high_degree campus shed,DC native_first,1500,MW,E,dc_cpu
+T5-27,Table V,low_degree campus shed,DC native_first,2000,MW,E,dc_cpu
+T5-28,IV,fuel saving at 40852,vs control,31570,USD/h,D,derived
+T6-01,Table VI,br 9259 P|Q|pct,control,924.3|297.0|100.0,MW|Mvar|%,V,audit
+T6-02,Table VI,br 9259 P|Q|pct,40852,894.3|361.8|99.4,MW|Mvar|%,V,audit
+T6-03,Table VI,br 9259 P|Q|pct,40851,910.7|336.3|100.0,MW|Mvar|%,V,audit
+T6-04,Table VI,br 9259 P|Q|pct,40860,932.8|269.1|100.0,MW|Mvar|%,V,audit
+T6-05,Table VI,br 9259 P|Q|pct,40515,934.3|263.6|100.0,MW|Mvar|%,V,audit
+T6-06,Table VI,br 9262 P|Q|pct,control,256.6|43.6|100.0,MW|Mvar|%,V,audit
+T6-07,Table VI,br 9262 P|Q|pct,40852,253.4|59.3|100.0,MW|Mvar|%,V,audit
+T6-08,Table VI,br 9262 P|Q|pct,40851,252.7|62.1|100.0,MW|Mvar|%,V,audit
+T6-09,Table VI,br 9262 P|Q|pct,40860,258.7|28.2|100.0,MW|Mvar|%,V,audit
+T6-10,Table VI,br 9262 P|Q|pct,40515,258.8|28.0|100.0,MW|Mvar|%,V,audit
+T6-11,Table VI,br 8887 P|Q|pct,control,200.7|23.8|100.0,MW|Mvar|%,V,audit
+T6-12,Table VI,br 8887 P|Q|pct,40852,194.1|33.6|97.5,MW|Mvar|%,V,audit
+T6-13,Table VI,br 8887 P|Q|pct,40851,198.7|27.9|99.2,MW|Mvar|%,V,audit
+T6-14,Table VI,br 8887 P|Q|pct,40860,201.3|18.4|100.0,MW|Mvar|%,V,audit
+T6-15,Table VI,br 8887 P|Q|pct,40515,201.4|17.8|100.0,MW|Mvar|%,V,audit
+T6-16,Table VI,br 9289-9291 per circuit P|Q|pct,control,202.9|31.0|100.0,MW|Mvar|%,V,audit
+T6-17,Table VI,br 9289-9291 per circuit P|Q|pct,40852,164.4|-53.2|84.2,MW|Mvar|%,V,audit
+T6-18,Table VI,br 9289-9291 per circuit P|Q|pct,40851,202.2|35.1|100.0,MW|Mvar|%,V,audit
+T6-19,Table VI,br 9289-9291 per circuit P|Q|pct,40860,203.2|28.8|100.0,MW|Mvar|%,V,audit
+T6-20,Table VI,br 9289-9291 per circuit P|Q|pct,40515,203.3|28.5|100.0,MW|Mvar|%,V,audit
+T6-21,Table VI,br 8801 P|Q|pct,control,89.1|19.6|72.2,MW|Mvar|%,V,audit
+T6-22,Table VI,br 8801 P|Q|pct,40852,76.2|12.0|61.0,MW|Mvar|%,V,audit
+T6-23,Table VI,br 8801 P|Q|pct,40851,69.8|24.1|58.4,MW|Mvar|%,V,audit
+T6-24,Table VI,br 8801 P|Q|pct,40860,122.2|16.0|97.5,MW|Mvar|%,V,audit
+T6-25,Table VI,br 8801 P|Q|pct,40515,125.6|14.3|100.0,MW|Mvar|%,V,audit
+T6-26,Table VI,br 9860 P|Q|pct,control,131.1|15.6|100.0,MW|Mvar|%,V,audit
+T6-27,Table VI,br 9860 P|Q|pct,40852,66.1|-1.3|50.1,MW|Mvar|%,V,audit
+T6-28,Table VI,br 9860 P|Q|pct,40851,119.5|8.4|90.8,MW|Mvar|%,V,audit
+T6-29,Table VI,br 9860 P|Q|pct,40860,86.4|0.9|65.4,MW|Mvar|%,V,audit
+T6-30,Table VI,br 9860 P|Q|pct,40515,91.8|2.1|69.6,MW|Mvar|%,V,audit
+T6-31,Table VI,br 9251-9253 per circuit P|Q|pct,control,304.5|105.2|20.1,MW|Mvar|%,V,audit
+T6-32,Table VI,br 9251-9253 per circuit P|Q|pct,40852,461.2|134.1|29.9,MW|Mvar|%,V,audit
+T6-33,Table VI,br 9251-9253 per circuit P|Q|pct,40851,300.0|118.7|20.1,MW|Mvar|%,V,audit
+T6-34,Table VI,br 9251-9253 per circuit P|Q|pct,40860,307.3|95.9|20.0,MW|Mvar|%,V,audit
+T6-35,Table VI,br 9251-9253 per circuit P|Q|pct,40515,307.9|94.0|20.0,MW|Mvar|%,V,audit
+T6-36,IV,active relief on br 9289-9291,40852 vs control; three circuits,115.4,MW,D,derived
+T6-37,IV,dual residual,col 829,3.82e-10,none,V,aw_elastic
+P01,IV,buses with negative active LMP,Areas 9 and 11; control,95,buses,C,aw_dual
+P02,IV,online generators at those buses at Pmin,control,44,units,C,aw_elastic
+P03,IV,their total Pmin,,2438.62,MW,E,struct
+P04,IV,LMP range at the 11 pocket units,control,-9622|-15531,USD/MWh,V,aw_dual
+P05,IV,shortfall removed by lifting 11 floors,AC control,66.47,MW,D,derived
+P06,IV,share of AC shortfall removed,,71.3,%,D,derived
+P07,IV,40860 native shedding with floors lifted,AC T1b,345.21,MW,I,ipopt
+P08,IV,reduction at 40860,AC T1b,21.3,%,D,derived
+P09,IV,40860 native shedding with floors lifted,DC,268.66,MW,E,dc_cpu
+P10,IV,DC cost with floors lifted at 40860,,2498797.94,USD/h,E,dc_cpu
+P11,IV,reduction at 40860,DC,23.5,%,D,derived
+V01,V,bus 40518 load,native,86.28|24.41,MW|Mvar,E,struct
+V02,V,bus 40518 lambda_P,col 787 equal,47201.7,USD/MWh,V,aw_dual
+V03,V,bus 40518 lambda_Q,col 787 equal,9891.1,USD/Mvarh,V,aw_dual
+V04,V,bus 40515 lambda_P,col 787 equal,39082.1,USD/MWh,V,aw_dual
+V05,V,bus 40515 lambda_Q,col 787 equal,9340.6,USD/Mvarh,V,aw_dual
+V06,V,threshold r* at 40515,unity pf,1.279,ratio,D,aw_dual
+V07,V,marginal value and r* at 40515,0.95 lagging,42152.2|1.186,USD/MWh|ratio,D,aw_dual
+V08,V,marginal value and r* at 40515,0.842 lagging,45066.7|1.110,USD/MWh|ratio,D,aw_dual
+V09,V,threshold r* at 40860,unity|0.95 lagging,1.354|1.251,ratio,D,aw_dual
+V10,V,T4a campus|native at 40515,r 1.25 unity pf,0.0|447.60,MW,I,ipopt
+V11,V,T4b campus|native at 40515,r 1.25 pf 0.95,264.26|263.90,MW,I,ipopt
+V12,V,T4c campus curtailment|native relief,r 1.30 unity pf,94.15|73.30,MW,I,ipopt
+V13,V,site gap AC r1000 to DC r1000,share of 881,44|5.0,sites|%,D,derived
+V14,V,of which in Areas 7-8,,34,sites,C,dc_cpu
+V15,V,site gap DC r1000 to DC r inf,share,837|95.0,sites|%,D,derived
+V16,V,MW gap DC r1000 to DC r inf,share,433530.3|98.1,MW|%,D,derived
+T7-01,Table VII,equal / r1.02 / r1.1 curtailed cols|sum campus|max dnative,AC,0|0.0|354.32,cols|MW|MW,V,aw_elastic
+T7-02,Table VII,voll_2 curtailed cols|sum campus|max dnative,AC r 2,10|4904.9|198.53,cols|MW|MW,V,aw_elastic
+T7-03,Table VII,voll_5 curtailed cols|sum campus|max dnative,AC r 5,11|5500.0|67.21,cols|MW|MW,V,aw_elastic
+T7-04,Table VII,voll_10 curtailed cols|sum campus|max dnative,AC r 10,20|8282.9|44.37,cols|MW|MW,V,aw_elastic
+T7-05,Table VII,voll_10 areas,A9|A11|A16,16|2|2,cols,C,aw_elastic
+T7-06,Table VII,voll_50 curtailed cols|sum campus|max dnative,AC r 50,30|14443.2|9.69,cols|MW|MW,V,aw_elastic
+T7-07,Table VII,voll_50 areas,A9|A11|A16,26|2|2,cols,C,aw_elastic
+T7-08,Table VII,voll_100 curtailed cols|sum campus|max dnative,AC r 100,34|17000.0|3.89,cols|MW|MW,V,aw_elastic
+T7-09,Table VII,voll_100 areas,A9|A11|A16,30|2|2,cols,C,aw_elastic
+T7-10,Table VII,native_first curtailed cols|sum campus|max dnative,AC r 1000,74|34805.7|0.56,cols|MW|MW,V,aw_elastic
+T7-11,Table VII,native_first areas,A9|A11|A16|low_deg,69|2|2|1,cols,C,aw_elastic
+T7-12,Table VII,voll_1000 curtailed cols|sum campus|max dnative,DC r 1000,118|43198.4|0.58,cols|MW|MW,E,dc_cpu
+T7-13,Table VII,voll_1000 areas,A9|A8|A7|A11|A16|portfolios,78|31|3|2|2|2,cols,E,dc_cpu
+T7-14,Table VII,native_first curtailed cols|sum campus|max dnative,DC r inf,955|476728.7|0.00,cols|MW|MW,E,dc_cpu
+T7-15,Table VII,areas curtailed,DC r inf,16,areas,E,dc_cpu
+T7-16,Table VII note,sum campus over cols >= 0.01 MW,AC r 1000,34805.65,MW,V,aw_elastic
+PF01,V,added reactive demand per campus,pf 0.95,164.34,Mvar,E,struct
+PF02,V,campus curtailment at 74192|74198,N-0 base case pf 0.95,74.12|67.89,MW,V,aw_elastic
+PF03,V,campus curtailment at 74192|74198,state 1137 r 1 pf 0.95,74.27|68.06,MW,V,aw_elastic
+PF04,V,total curtailment and sites,r 2 pf 0.95,5168|14,MW|sites,V,aw_elastic
+PF05,V,total curtailment and sites,r 1000 pf 0.95,36185|87,MW|sites,V,aw_elastic
+N01,VI,nc cells per policy,range over policies,55|144,cells,C,aw_elastic
+N02,VI,largest primal residual among nc cells,all policies,5.18e-3,p.u.,V,aw_elastic
+N03,VI,DC maximum cost-gap residual,r 1000,1.14e-4,USD/h,E,dc_cpu
+N04,VI,redispatch to recover the last 1.49 MW,V_nat 5000 to 50000,31922,USD/h,V,aw_elastic
+N05,VI,control shedding at V_nat 5000,,94.77,MW,V,aw_elastic
+N06,VI,change in nc cells from dedup,range over policies,-4|-20,cells,C,aw_elastic
+N07,VI,failure overlap orig to dedup,equal; observed|expected,11|8.2,cells,C,aw_elastic
+N08,VI,failure overlap orig to dedup,voll_10; observed|expected,2|2.4,cells,C,aw_elastic
+N09,VI,col 466 regularization step,iter|dw,155|0.13,it|none,V,aw_elastic
+N10,VI,col 466 prim before|after,,2.68e-4|4.14e-10,p.u.,V,aw_elastic
+N11,VI,col 466 dual before|after,,6.01e-3|5.56e-7,none,V,aw_elastic
+N12,VI,median iterations of nc cells,,219,it,C,aw_elastic
+N13,VI,col 859 campus curtailment shift,r 1000,209.5|272.1,MW,V,aw_elastic
+N14,VI,col 859 native trade and objective change,r 1000,0.070|-500,MW|USD/h,V,aw_elastic
+T8-01,Table VIII,equal tiers strict|acc|nc,orig,175|760|96,cells,C,aw_elastic
+T8-02,Table VIII,equal tiers strict|acc|nc,dedup,172|771|88,cells,C,aw_elastic
+T8-03,Table VIII,equal dual p50,orig|dedup,7.52e-5|7.68e-5,none,V,aw_elastic
+T8-04,Table VIII,equal sum native,orig|dedup,100229.39|100229.36,MW,V,aw_elastic
+T8-05,Table VIII,equal sum campus,orig|dedup,0.00|0.00,MW,V,aw_elastic
+T8-06,Table VIII,voll_2 tiers strict|acc|nc,orig,164|802|65,cells,C,aw_elastic
+T8-07,Table VIII,voll_2 tiers strict|acc|nc,dedup,156|814|61,cells,C,aw_elastic
+T8-08,Table VIII,voll_2 dual p50,orig|dedup,7.88e-5|8.16e-5,none,V,aw_elastic
+T8-09,Table VIII,voll_2 sum native,orig|dedup,96858.71|96858.63,MW,V,aw_elastic
+T8-10,Table VIII,voll_2 sum campus,orig|dedup,4904.92|4905.18,MW,V,aw_elastic
+T8-11,Table VIII,voll_10 tiers strict|acc|nc,orig,165|811|55,cells,C,aw_elastic
+T8-12,Table VIII,voll_10 tiers strict|acc|nc,dedup,179|807|45,cells,C,aw_elastic
+T8-13,Table VIII,voll_10 dual p50,orig|dedup,7.81e-5|7.84e-5,none,V,aw_elastic
+T8-14,Table VIII,voll_10 sum native,orig|dedup,96274.15|96274.06,MW,V,aw_elastic
+T8-15,Table VIII,voll_10 sum campus,orig|dedup,8282.87|8281.00,MW,V,aw_elastic
+T8-16,Table VIII,native_first tiers strict|acc|nc,orig,171|716|144,cells,C,aw_elastic
+T8-17,Table VIII,native_first tiers strict|acc|nc,dedup,152|755|124,cells,C,aw_elastic
+T8-18,Table VIII,native_first dual p50,orig|dedup,8.28e-5|8.27e-5,none,V,aw_elastic
+T8-19,Table VIII,native_first sum native,orig|dedup,95914.44|95913.37,MW,V,aw_elastic
+T8-20,Table VIII,native_first sum campus,orig|dedup,34805.93|34835.31,MW,V,aw_elastic
+AU01,VI,largest native-sum difference orig vs dedup,relative|absolute,0.0012|1.07,%|MW,D,derived
+AU02,VI,median cell difference orig vs dedup,range,0.0035|0.0090,MW,V,aw_elastic
+AU03,VI,standalone export of col 0,cost|shed,2532397.51|93.2846,USD/h|MW,V,aw_elastic
+AU04,VI,batch sweep col 0,cost|shed,2532392.62|93.2844,USD/h|MW,V,aw_elastic
+T9-01,Table IX,col 0 control orig r1,max dP|dQ|dshed|dcost,3.11e-8|1.40e-7|1.42e-14|4.66e-9,MW|Mvar|MW|USD/h,V,audit
+T9-02,Table IX,col 0 control dedup r1 (vector not stored),max dP|dQ|dshed|dcost,5.38e-7|7.66e-6|1.28e-13|2.33e-9,MW|Mvar|MW|USD/h,V,audit
+T9-03,Table IX,col 466 dedup r1 (vector not stored),max dP|dQ|dshed|dcost,3.41e-8|4.54e-8|2.70e-13|9.31e-10,MW|Mvar|MW|USD/h,V,audit
+T9-04,Table IX,col 830 40852 r1,max dP|dQ|dshed|dcost,7.41e-7|6.30e-6|0.00|9.31e-10,MW|Mvar|MW|USD/h,V,audit
+T9-05,Table IX,col 829 40851 r1,max dP|dQ|dshed|dcost,7.33e-6|1.59e-5|9.76e-19|4.66e-10,MW|Mvar|MW|USD/h,V,audit
+T9-06,Table IX,col 831 40860 r1,max dP|dQ|dshed|dcost,1.47e-7|1.27e-7|5.68e-14|1.40e-9,MW|Mvar|MW|USD/h,V,audit
+T9-07,Table IX,col 787 40515 r1,max dP|dQ|dshed|dcost,3.02e-7|3.27e-7|6.25e-13|5.12e-9,MW|Mvar|MW|USD/h,V,audit
+T9-08,Table IX,col 831 40860 r2,max dP|dQ|dshed|dcost,2.91e-7|2.08e-7|1.99e-13|3.73e-9,MW|Mvar|MW|USD/h,V,audit
+T9-09,Table IX,col 831 40860 r1000,max dP|dQ|dshed|dcost,1.67e-7|2.45e-7|4.26e-14|0.00,MW|Mvar|MW|USD/h,V,audit
+T9-10,Table IX,col 787 40515 r2,max dP|dQ|dshed|dcost,7.56e-7|1.38e-7|1.71e-13|1.86e-9,MW|Mvar|MW|USD/h,V,audit
+T9-11,Table IX,col 787 40515 r1000,max dP|dQ|dshed|dcost,1.81e-6|1.24e-6|3.41e-13|4.66e-9,MW|Mvar|MW|USD/h,V,audit
+T9-12,Table IX,limit violations V|Pg|Qg|MVA,all 11 solutions,0.0|0.0|0.0|0.0,p.u.|MW|Mvar|MVA,E,audit
+T10-01,Table X,40852 pure inelastic,Ipopt iters|time|rel obj,169|62.1|7.44e-10,it|s|none,I,ipopt
+T10-02,Table X,40851 pure inelastic,Ipopt iters|time|rel obj,191|69.3|1.03e-8,it|s|none,I,ipopt
+T10-03,Table X,control elastic r1,ArcWake nat|Ipopt nat,93.2844|93.2799,MW,I,ipopt
+T10-04,Table X,control elastic r1,Ipopt iters|time|rel obj|rel fuel,439|150.4|3.33e-5|6.11e-6,it|s|none|none,I,ipopt
+T10-05,Table X,40860 elastic r1,ArcWake nat|Ipopt nat,438.4319|438.4273,MW,I,ipopt
+T10-06,Table X,40860 elastic r1,Ipopt iters|time|rel obj|rel fuel,292|92.8|9.72e-6|1.77e-6,it|s|none|none,I,ipopt
+T10-07,Table X,40515 elastic r1,ArcWake nat|Ipopt nat,447.6006|447.5960,MW,I,ipopt
+T10-08,Table X,40515 elastic r1,Ipopt iters|time|rel obj|rel fuel,261|85.2|9.54e-6|3.25e-6,it|s|none|none,I,ipopt
+T10-09,Table X,40860 elastic r2,ArcWake nat|Ipopt nat,93.3014|93.2799,MW,I,ipopt
+T10-10,Table X,40860 elastic r2,Ipopt iters|time|rel obj|rel fuel,296|103.3|2.44e-5|2.35e-4,it|s|none|none,I,ipopt
+T10-11,Table X,max binding-circuit flow difference,40852 pure inelastic,0.093|0.251,MW|Mvar,I,ipopt
+T10-12,VI,Ipopt control solution cost,col 0,2532377.14,USD/h,I,ipopt
+T10-13,VI,Ipopt control residuals,scaled dual|primal,4.99e-8|7.71e-8,none,I,ipopt
+LIM01,VII,nc share of 1031 columns,range over policies,5.3|14.0,%,D,derived

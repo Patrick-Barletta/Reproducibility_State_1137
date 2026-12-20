@@ -1,0 +1,171 @@
+B05    | II-B           | aw_inelastic | T | 2500812.26                       | 2500812.26                       | IDENTICAL
+B06    | II-B           | aw_inelastic | V | 6.70e-9                          | 6.69e-9                          | CHANGED
+B07    | II-B           | aw_inelastic | T | 2511226.63                       | 2511226.63                       | IDENTICAL
+B08    | II-B           | aw_inelastic | V | 1.53e-11                         | 1.53e-11                         | IDENTICAL
+B09    | II-B           | aw_elastic   | V | 8.78                             | 8.78                             | IDENTICAL
+B10    | II-B           | aw_inelastic | C | 1031                             | 1031                             | IDENTICAL
+B13    | II-B           | aw_inelastic | C | 1031                             | 1031                             | IDENTICAL
+B16    | II-B           | audit        | T | 10.94                            | 10.94                            | IDENTICAL
+B17    | II-B           | audit        | T | 304.44                           | 304.44                           | IDENTICAL
+C03    | II-C           | aw_elastic   | V | 4e-4                             | 4e-4                             | IDENTICAL
+T2-02  | Table II       | aw_elastic   | V | 93.28                            | 93.28                            | IDENTICAL
+T2-07  | Table II       | aw_elastic   | V | 65.98                            | 65.98                            | IDENTICAL
+T2-08  | Table II       | aw_elastic   | V | 22.86                            | 22.86                            | IDENTICAL
+T2-09  | Table II       | aw_elastic   | V | 4.44                             | 4.44                             | IDENTICAL
+T2-11  | Table II       | aw_elastic   | V | 2532392.62                       | 2532392.62                       | IDENTICAL
+T2-13  | Table II       | audit        | V | 0.9518                           | 0.9518                           | IDENTICAL
+T2-14  | Table II       | audit        | V | 1.1000                           | 1.1000                           | IDENTICAL
+T2-15  | Table II       | audit        | C | 14                               | 14                               | IDENTICAL
+T2-16  | III            | audit        | V | 0.9000                           | 0.9000                           | IDENTICAL
+T3-01  | Table III      | audit        | V | 970.81|924.26|297.02|46.55       | 970.81|924.26|297.02|46.55       | IDENTICAL
+T3-02  | Table III      | audit        | V | 260.26|256.58|43.59|3.68         | 260.26|256.58|43.59|3.68         | IDENTICAL
+T3-03  | Table III      | audit        | V | 202.13|200.72|23.82|1.41         | 202.13|200.72|23.82|1.41         | IDENTICAL
+T3-04  | Table III      | audit        | V | 205.24|202.89|30.97|2.35         | 205.24|202.89|30.97|2.35         | IDENTICAL
+T3-05  | Table III      | audit        | V | 205.24|202.89|30.97|2.35         | 205.24|202.89|30.97|2.35         | IDENTICAL
+T3-06  | Table III      | audit        | V | 205.24|202.89|30.97|2.35         | 205.24|202.89|30.97|2.35         | IDENTICAL
+T3-07  | Table III      | audit        | V | 132.03|131.10|15.60|0.93         | 132.03|131.10|15.60|0.93         | IDENTICAL
+L01    | IV             | aw_dual      | V | -15563.0                         | -15563.0                         | IDENTICAL
+L02    | IV             | aw_dual      | V | -7774.8                          | -7774.8                          | IDENTICAL
+L03    | IV             | aw_dual      | V | 29010.2                          | 29010.2                          | IDENTICAL
+L04    | IV             | aw_dual      | V | 6679.1                           | 6679.1                           | IDENTICAL
+L05    | IV             | aw_dual      | D | 44573.2                          | 44573.2                          | IDENTICAL
+L06    | IV             | aw_dual      | V | 4485.91                          | 4485.91                          | IDENTICAL
+L07    | IV             | aw_dual      | D | 80389.2                          | 80389.2                          | IDENTICAL
+L08    | IV             | aw_dual      | V | 7975.83                          | 7975.83                          | IDENTICAL
+L09    | VI             | aw_dual      | V | 64826                            | 64826                            | IDENTICAL
+T5-01  | Table V        | aw_elastic   | V | 62.84|93.28|93.28|93.29          | 62.84|93.28|93.28|93.29          | IDENTICAL
+T5-02  | Table V        | aw_elastic   | V | 2532393|acceptable               | 2532393|acceptable               | IDENTICAL
+T5-03  | Table V        | aw_elastic   | T | 0.00|0.00|0.00|0.00              | 0.00|0.00|0.00|0.00              | IDENTICAL
+T5-04  | Table V        | aw_elastic   | T | 2500822|strict|58                | 2500822|strict|58                | IDENTICAL
+T5-05  | Table V        | aw_elastic   | T | 0.00|0.00|0.00|0.00              | 0.00|0.00|0.00|0.00              | IDENTICAL
+T5-06  | Table V        | aw_elastic   | T | 2511237|strict|69                | 2511237|strict|69                | IDENTICAL
+T5-07  | Table V        | aw_elastic   | V | 0.00|8.78|8.78|8.78              | 0.00|8.78|8.78|8.78              | IDENTICAL
+T5-08  | Table V        | aw_elastic   | V | 2530796|acceptable               | 2530796|acceptable               | IDENTICAL
+T5-09  | Table V        | aw_elastic   | V | 4.84|34.86|34.86|34.86           | 4.84|34.86|34.89|34.98           | CHANGED
+T5-10  | Table V        | aw_elastic   | V | 2523714|acceptable               | 2523714|acceptable               | IDENTICAL
+T5-11  | Table V        | aw_elastic   | T | 351.08|438.43|93.30|93.29        | 351.08|438.43|93.30|93.29        | IDENTICAL
+T5-12  | Table V        | aw_elastic   | T | 0.0|0.0|500.0|500.0              | 0.0|0.0|500.0|500.0              | IDENTICAL
+T5-13  | Table V        | aw_elastic   | T | 2558607|strict|93                | 2558607|strict|93                | IDENTICAL
+T5-14  | Table V        | aw_elastic   | T | 339.68|447.60|93.29|93.30        | 339.68|447.60|93.29|93.30        | IDENTICAL
+T5-15  | Table V        | aw_elastic   | T | 0.0|0.0|500.0|500.0              | 0.0|0.0|500.0|500.0              | IDENTICAL
+T5-16  | Table V        | aw_elastic   | T | 2555407|strict|91                | 2555407|strict|91                | IDENTICAL
+T5-17  | Table V        | aw_elastic   | V | 301.11|362.86|138.40|93.35       | 301.11|362.86|138.40|93.35       | IDENTICAL
+T5-18  | Table V        | aw_elastic   | V | 0.0|0.0|404.9|500.0              | 0.0|0.0|404.9|500.0              | IDENTICAL
+T5-19  | Table V        | aw_elastic   | V | 2557237|acceptable               | 2557237|acceptable               | IDENTICAL
+T5-20  | Table V        | aw_elastic   | V | 64.57|93.80|93.80|93.80          | 64.57|93.80|93.80|93.80          | IDENTICAL
+T5-21  | Table V        | aw_elastic   | V | 2574395|acceptable               | 2574395|acceptable               | IDENTICAL
+T5-22  | Table V        | aw_elastic   | V | 66.79|95.86|95.86|93.73          | 66.79|95.86|95.86|93.73          | IDENTICAL
+T5-23  | Table V        | aw_elastic   | V | 500.0                            | 500.0                            | IDENTICAL
+T5-24  | Table V        | aw_elastic   | V | 2565076|nc                       | 2565076|nc                       | IDENTICAL
+T5-25  | Table V        | aw_elastic   | V | 5.74e-6|3.43e-6|2.63e-10|219     | 1.17e-5|9.89e-6|3.13e-10|220     | CHANGED
+T6-01  | Table VI       | audit        | V | 924.3|297.0|100.0                | 924.3|297.0|100.0                | IDENTICAL
+T6-02  | Table VI       | audit        | V | 894.3|361.8|99.4                 | 894.3|361.8|99.4                 | IDENTICAL
+T6-03  | Table VI       | audit        | V | 910.7|336.3|100.0                | 910.7|336.3|100.0                | IDENTICAL
+T6-04  | Table VI       | audit        | V | 932.8|269.1|100.0                | 932.8|269.1|100.0                | IDENTICAL
+T6-05  | Table VI       | audit        | V | 934.3|263.6|100.0                | 934.3|263.6|100.0                | IDENTICAL
+T6-06  | Table VI       | audit        | V | 256.6|43.6|100.0                 | 256.6|43.6|100.0                 | IDENTICAL
+T6-07  | Table VI       | audit        | V | 253.4|59.3|100.0                 | 253.4|59.3|100.0                 | IDENTICAL
+T6-08  | Table VI       | audit        | V | 252.7|62.1|100.0                 | 252.7|62.1|100.0                 | IDENTICAL
+T6-09  | Table VI       | audit        | V | 258.7|28.2|100.0                 | 258.7|28.2|100.0                 | IDENTICAL
+T6-10  | Table VI       | audit        | V | 258.8|28.0|100.0                 | 258.8|28.0|100.0                 | IDENTICAL
+T6-11  | Table VI       | audit        | V | 200.7|23.8|100.0                 | 200.7|23.8|100.0                 | IDENTICAL
+T6-12  | Table VI       | audit        | V | 194.1|33.6|97.5                  | 194.1|33.6|97.5                  | IDENTICAL
+T6-13  | Table VI       | audit        | V | 198.7|27.9|99.2                  | 198.6|27.9|99.2                  | INSIDE_TOL(round)
+T6-14  | Table VI       | audit        | V | 201.3|18.4|100.0                 | 201.3|18.3|100.0                 | INSIDE_TOL(round)
+T6-15  | Table VI       | audit        | V | 201.4|17.8|100.0                 | 201.3|17.8|100.0                 | INSIDE_TOL(round)
+T6-16  | Table VI       | audit        | V | 202.9|31.0|100.0                 | 202.9|31.0|100.0                 | IDENTICAL
+T6-17  | Table VI       | audit        | V | 164.4|-53.2|84.2                 | 164.4|-53.2|84.2                 | IDENTICAL
+T6-18  | Table VI       | audit        | V | 202.2|35.1|100.0                 | 202.2|35.1|100.0                 | IDENTICAL
+T6-19  | Table VI       | audit        | V | 203.2|28.8|100.0                 | 203.2|28.8|100.0                 | IDENTICAL
+T6-20  | Table VI       | audit        | V | 203.3|28.5|100.0                 | 203.3|28.5|100.0                 | IDENTICAL
+T6-21  | Table VI       | audit        | V | 89.1|19.6|72.2                   | 89.1|19.6|72.2                   | IDENTICAL
+T6-22  | Table VI       | audit        | V | 76.2|12.0|61.0                   | 76.2|12.0|61.0                   | IDENTICAL
+T6-23  | Table VI       | audit        | V | 69.8|24.1|58.4                   | 69.8|24.1|58.4                   | IDENTICAL
+T6-24  | Table VI       | audit        | V | 122.2|16.0|97.5                  | 122.2|16.0|97.5                  | IDENTICAL
+T6-25  | Table VI       | audit        | V | 125.6|14.3|100.0                 | 125.6|14.3|100.0                 | IDENTICAL
+T6-26  | Table VI       | audit        | V | 131.1|15.6|100.0                 | 131.1|15.6|100.0                 | IDENTICAL
+T6-27  | Table VI       | audit        | V | 66.1|-1.3|50.1                   | 66.1|-1.3|50.1                   | IDENTICAL
+T6-28  | Table VI       | audit        | V | 119.5|8.4|90.8                   | 119.5|8.4|90.8                   | IDENTICAL
+T6-29  | Table VI       | audit        | V | 86.4|0.9|65.4                    | 86.4|0.9|65.4                    | IDENTICAL
+T6-30  | Table VI       | audit        | V | 91.8|2.1|69.6                    | 91.8|2.0|69.6                    | INSIDE_TOL(round)
+T6-31  | Table VI       | audit        | V | 304.5|105.2|20.1                 | 304.5|105.2|20.0                 | INSIDE_TOL(round)
+T6-32  | Table VI       | audit        | V | 461.2|134.1|29.9                 | 461.2|134.1|29.9                 | IDENTICAL
+T6-33  | Table VI       | audit        | V | 300.0|118.7|20.1                 | 300.0|118.7|20.1                 | IDENTICAL
+T6-34  | Table VI       | audit        | V | 307.3|95.9|20.0                  | 307.3|95.9|20.0                  | IDENTICAL
+T6-35  | Table VI       | audit        | V | 307.9|94.0|20.0                  | 307.9|94.0|20.0                  | IDENTICAL
+T6-37  | IV             | aw_elastic   | V | 3.82e-10                         | 3.82e-10                         | IDENTICAL
+P01    | IV             | aw_dual      | C | 95                               | 95                               | IDENTICAL
+P02    | IV             | aw_elastic   | C | 44                               | 44                               | IDENTICAL
+P04    | IV             | aw_dual      | V | -9622|-15531                     | -9622|-15531                     | IDENTICAL
+V02    | V              | aw_dual      | V | 47201.7                          | 47201.7                          | IDENTICAL
+V03    | V              | aw_dual      | V | 9891.1                           | 9891.1                           | IDENTICAL
+V04    | V              | aw_dual      | V | 39082.1                          | 39082.1                          | IDENTICAL
+V05    | V              | aw_dual      | V | 9340.6                           | 9340.6                           | IDENTICAL
+V06    | V              | aw_dual      | D | 1.279                            | 1.279                            | IDENTICAL
+V07    | V              | aw_dual      | D | 42152.2|1.186                    | 42152.2|1.186                    | IDENTICAL
+V08    | V              | aw_dual      | D | 45066.7|1.110                    | 45066.7|1.109                    | INSIDE_TOL(round)
+V09    | V              | aw_dual      | D | 1.354|1.251                      | 1.354|1.251                      | IDENTICAL
+T7-01  | Table VII      | aw_elastic   | V | 0|0.0|354.32                     | 0|0.0|354.32                     | IDENTICAL
+T7-02  | Table VII      | aw_elastic   | V | 10|4904.9|198.53                 | 10|4904.9|198.53                 | IDENTICAL
+T7-03  | Table VII      | aw_elastic   | V | 11|5500.0|67.21                  | 11|5500.0|67.21                  | IDENTICAL
+T7-04  | Table VII      | aw_elastic   | V | 20|8282.9|44.37                  | 20|8276.9|44.37                  | INSIDE_TOL
+T7-05  | Table VII      | aw_elastic   | C | 16|2|2                           | 16|2|2                           | IDENTICAL
+T7-06  | Table VII      | aw_elastic   | V | 30|14443.2|9.69                  | 30|14443.2|9.69                  | IDENTICAL
+T7-07  | Table VII      | aw_elastic   | C | 26|2|2                           | 26|2|2                           | IDENTICAL
+T7-08  | Table VII      | aw_elastic   | V | 34|17000.0|3.89                  | 34|17000.0|3.89                  | IDENTICAL
+T7-09  | Table VII      | aw_elastic   | C | 30|2|2                           | 30|2|2                           | IDENTICAL
+T7-10  | Table VII      | aw_elastic   | V | 74|34805.7|0.56                  | 74|34805.7|0.56                  | IDENTICAL
+T7-11  | Table VII      | aw_elastic   | C | 69|2|2|1                         | 69|2|2|1                         | IDENTICAL
+T7-16  | Table VII note | aw_elastic   | V | 34805.65                         | 34805.65                         | IDENTICAL
+PF02   | V              | aw_elastic   | V | 74.12|67.89                      | 74.12|67.89                      | IDENTICAL
+PF03   | V              | aw_elastic   | V | 74.27|68.06                      | 74.27|68.06                      | IDENTICAL
+PF04   | V              | aw_elastic   | V | 5168|14                          | 5168|14                          | IDENTICAL
+PF05   | V              | aw_elastic   | V | 36185|87                         | 36185|87                         | IDENTICAL
+N01    | VI             | aw_elastic   | C | 55|144                           | 52|138                           | CHANGED
+N02    | VI             | aw_elastic   | V | 5.18e-3                          | 5.98e-3                          | INSIDE_TOL
+N04    | VI             | aw_elastic   | V | 31922                            | 31922                            | IDENTICAL
+N05    | VI             | aw_elastic   | V | 94.77                            | 94.77                            | IDENTICAL
+N06    | VI             | aw_elastic   | C | -4|-20                           | -3|-20                           | CHANGED
+N07    | VI             | aw_elastic   | C | 11|8.2                           | 11|7.7                           | CHANGED
+N08    | VI             | aw_elastic   | C | 2|2.4                            | 0|2.3                            | CHANGED
+N09    | VI             | aw_elastic   | V | 155|0.13                         | 155|0.13                         | IDENTICAL
+N10    | VI             | aw_elastic   | V | 2.68e-4|4.14e-10                 | 2.68e-4|4.14e-10                 | IDENTICAL
+N11    | VI             | aw_elastic   | V | 6.01e-3|5.56e-7                  | 6.01e-3|5.56e-7                  | IDENTICAL
+N12    | VI             | aw_elastic   | C | 219                              | 220                              | CHANGED
+N13    | VI             | aw_elastic   | V | 209.5|272.1                      | 209.5|272.1                      | IDENTICAL
+N14    | VI             | aw_elastic   | V | 0.070|-500                       | 0.070|-500                       | IDENTICAL
+T8-01  | Table VIII     | aw_elastic   | C | 175|760|96                       | 179|758|94                       | CHANGED
+T8-02  | Table VIII     | aw_elastic   | C | 172|771|88                       | 171|775|85                       | CHANGED
+T8-03  | Table VIII     | aw_elastic   | V | 7.52e-5|7.68e-5                  | 7.35e-5|7.68e-5                  | INSIDE_TOL
+T8-04  | Table VIII     | aw_elastic   | V | 100229.39|100229.36              | 100229.27|100229.18              | INSIDE_TOL
+T8-05  | Table VIII     | aw_elastic   | V | 0.00|0.00                        | 0.00|0.00                        | IDENTICAL
+T8-06  | Table VIII     | aw_elastic   | C | 164|802|65                       | 167|802|62                       | CHANGED
+T8-07  | Table VIII     | aw_elastic   | C | 156|814|61                       | 156|816|59                       | CHANGED
+T8-08  | Table VIII     | aw_elastic   | V | 7.88e-5|8.16e-5                  | 7.82e-5|8.10e-5                  | INSIDE_TOL
+T8-09  | Table VIII     | aw_elastic   | V | 96858.71|96858.63                | 96858.86|96858.29                | INSIDE_TOL
+T8-10  | Table VIII     | aw_elastic   | V | 4904.92|4905.18                  | 4904.92|4905.18                  | IDENTICAL
+T8-11  | Table VIII     | aw_elastic   | C | 165|811|55                       | 166|811|54                       | CHANGED
+T8-12  | Table VIII     | aw_elastic   | C | 179|807|45                       | 179|809|43                       | CHANGED
+T8-13  | Table VIII     | aw_elastic   | V | 7.81e-5|7.84e-5                  | 7.74e-5|7.84e-5                  | INSIDE_TOL
+T8-14  | Table VIII     | aw_elastic   | V | 96274.15|96274.06                | 96274.32|96274.06                | INSIDE_TOL
+T8-15  | Table VIII     | aw_elastic   | V | 8282.87|8281.00                  | 8276.92|8281.00                  | CHANGED
+T8-16  | Table VIII     | aw_elastic   | C | 171|716|144                      | 172|721|138                      | CHANGED
+T8-17  | Table VIII     | aw_elastic   | C | 152|755|124                      | 153|760|118                      | CHANGED
+T8-18  | Table VIII     | aw_elastic   | V | 8.28e-5|8.27e-5                  | 8.24e-5|8.28e-5                  | INSIDE_TOL
+T8-19  | Table VIII     | aw_elastic   | V | 95914.44|95913.37                | 95914.60|95913.06                | INSIDE_TOL
+T8-20  | Table VIII     | aw_elastic   | V | 34805.93|34835.31                | 34805.93|34835.31                | IDENTICAL
+AU02   | VI             | aw_elastic   | V | 0.0035|0.0090                    | 0.0035|0.0089                    | INSIDE_TOL
+AU03   | VI             | aw_elastic   | V | 2532397.51|93.2846               | 2532397.51|93.2846               | IDENTICAL
+AU04   | VI             | aw_elastic   | V | 2532392.62|93.2844               | 2532392.62|93.2844               | IDENTICAL
+T9-01  | Table IX       | audit        | V | 3.11e-8|1.40e-7|1.42e-14|4.66e-9 | 3.11e-8|1.40e-7|8.53e-14|4.66e-9 | CHANGED
+T9-02  | Table IX       | audit        | V | 5.38e-7|7.66e-6|1.28e-13|2.33e-9 | 5.38e-7|7.66e-6|4.26e-14|2.33e-9 | CHANGED
+T9-03  | Table IX       | audit        | V | 3.41e-8|4.54e-8|2.70e-13|9.31e-10 | 3.41e-8|4.54e-8|4.26e-14|9.31e-10 | INSIDE_TOL(round)
+T9-04  | Table IX       | audit        | V | 7.41e-7|6.30e-6|0.00|9.31e-10    | 7.41e-7|6.30e-6|5.42e-20|9.31e-10 | CHANGED
+T9-05  | Table IX       | audit        | V | 7.33e-6|1.59e-5|9.76e-19|4.66e-10 | 7.33e-6|1.59e-5|5.42e-20|4.66e-10 | CHANGED
+T9-06  | Table IX       | audit        | V | 1.47e-7|1.27e-7|5.68e-14|1.40e-9 | 1.47e-7|1.27e-7|4.55e-13|1.40e-9 | CHANGED
+T9-07  | Table IX       | audit        | V | 3.02e-7|3.27e-7|6.25e-13|5.12e-9 | 3.02e-7|3.27e-7|3.98e-13|5.12e-9 | CHANGED
+T9-08  | Table IX       | audit        | V | 2.91e-7|2.08e-7|1.99e-13|3.73e-9 | 2.91e-7|2.08e-7|4.26e-14|3.73e-9 | CHANGED
+T9-09  | Table IX       | audit        | V | 1.67e-7|2.45e-7|4.26e-14|0.00    | 1.67e-7|2.45e-7|1.42e-14|0.00    | CHANGED
+T9-10  | Table IX       | audit        | V | 7.56e-7|1.38e-7|1.71e-13|1.86e-9 | 7.56e-7|1.38e-7|1.14e-13|1.86e-9 | CHANGED
+T9-11  | Table IX       | audit        | V | 1.81e-6|1.24e-6|3.41e-13|4.66e-9 | 1.81e-6|1.24e-6|1.42e-14|4.66e-9 | CHANGED
+T9-12  | Table IX       | audit        | E | 0.0|0.0|0.0|0.0                  | 0.0|0.0|0.0|0.0                  | IDENTICAL
